@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>FuelCalcu</title>
+</head>
+<body>
+
+    <h1 class="section">Welcome to FuelCalcu</h1>
+    <div class="hre"></div>
+    <div class="hre">
+        <p class="subtopic">
+            This web app calculates fuel costs quickly and easily. Enter your trip distance, your vehicle's fuel consumption per 100 km, and the fuel price per liter, then click "Calculate". The total fuel cost is displayed instantly, helping you plan your budget. The simple design with a soft color theme makes it easy and pleasant to use.
+        </p>
+    </div>
+    
+    <div class="background-web">
+        <h1>Fuel Cost Calculator</h1>
+
+        <label for="distance">Distance (km)</label>
+        <input type="number" id="distance" placeholder="Enter distance">
+
+        <label for="consumption">Fuel consumption (L/100km)</label>
+        <input type="number" id="consumption" placeholder="Enter fuel consumption">
+
+        <label for="price">Fuel price (per L)</label>
+        <input type="number" id="price" placeholder="Enter fuel price">
+
+        <button id="Calculator">Calculate</button>
+        <div id="result">Total cost:</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
